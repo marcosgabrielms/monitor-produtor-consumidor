@@ -26,10 +26,8 @@ Este projeto não requer bibliotecas externas, apenas o Python 3.
 3.  Execute o script:
 
     ```bash
-    python nome_do_arquivo.py
+    python monitor_so.py
     ```
-
-    (Substitua `nome_do_arquivo.py` pelo nome que você salvou, ex: `monitor_so.py`).
 
 ## 🛠️ Configurando a Simulação
 
